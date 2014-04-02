@@ -46,9 +46,12 @@
     ```
 
 4. Run
-``` mvn package teamcity-sdk:run ```
+``` mvn package teamcity-sdk:start ```
 5. Now you have TeamCity server and agent with your plugin running.
 
    Open browser and go to [http://localhost:8111](http://localhost:8111)
 
    Debug ports: **10111** for server and **10112** for agent
+
+**P.S.**
+Run ```mvn teamcity-sdk:stop``` to shut down server and agent.
