@@ -1,4 +1,4 @@
-# Quickstart
+### Quickstart
 
 1. Get yourself JDK (1.6+) and Maven3
 
