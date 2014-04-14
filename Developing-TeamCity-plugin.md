@@ -35,7 +35,7 @@
               <plugin>
                     <groupId>org.jetbrains.teamcity</groupId>
                     <artifactId>teamcity-sdk-maven-plugin</artifactId>
-                    <version>0.1-SNAPSHOT</version>
+                    <version>0.1</version>
                     <inherited>false</inherited>
                     <configuration>
                         <teamcityDir>/path/to/Teamcity_8.1.1</teamcityDir>
