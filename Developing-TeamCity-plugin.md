@@ -9,10 +9,10 @@
 
 3. In root pom.xml
 
-    3.1. Set required TeamCity version
+    3.1. Check (and update if required) TeamCity version
     ```xml
   <properties>
-      <teamcity-version>8.1.1</teamcity-version>
+      <teamcity-version>8.1.4</teamcity-version>
   </properties>
     ```
 
@@ -38,7 +38,7 @@
                     <version>0.1</version>
                     <inherited>false</inherited>
                     <configuration>
-                        <teamcityDir>/path/to/Teamcity_8.1.1</teamcityDir>
+                        <teamcityDir>/path/to/Teamcity_8.1.4</teamcityDir>
                     </configuration>
               </plugin>
       </plugins>
