@@ -41,7 +41,7 @@ mvn archetype:generate \
               <plugin>
                     <groupId>org.jetbrains.teamcity</groupId>
                     <artifactId>teamcity-sdk-maven-plugin</artifactId>
-                    <version>0.1</version>
+                    <version>0.2</version>
                     <inherited>false</inherited>
                     <configuration>
                         <teamcityDir>/path/to/Teamcity_8.1.4</teamcityDir>
@@ -52,7 +52,7 @@ mvn archetype:generate \
     ```
 
 4. Run
-``` mvn package teamcity-sdk:start ```
+``` mvn package tc-sdk:start ```
 5. Now you have TeamCity server and agent with your plugin running.
 
    Open browser and go to [http://localhost:8111](http://localhost:8111)
@@ -60,4 +60,4 @@ mvn archetype:generate \
    Debug ports: **10111** for server and **10112** for agent
 
 **P.S.**
-Run ```mvn teamcity-sdk:stop``` to shut down server and agent.
+Run ```mvn tc-sdk:stop``` to shut down server and agent.
