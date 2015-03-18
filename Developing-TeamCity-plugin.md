@@ -8,7 +8,7 @@ mvn archetype:generate \
  -DarchetypeRepository=http://repository.jetbrains.com/all \
  -DarchetypeArtifactId=teamcity-plugin \
  -DarchetypeGroupId=org.jetbrains.teamcity.archetypes \
- -DarchetypeVersion=8.1.4
+ -DarchetypeVersion=LATEST
 ```
 
  and enter your GroupId (will be used as package prefix), ArtifactId (will be used as plugin name), Version 
