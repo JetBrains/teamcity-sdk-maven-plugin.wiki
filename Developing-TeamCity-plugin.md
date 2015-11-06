@@ -8,7 +8,7 @@ mvn archetype:generate \
  -DarchetypeRepository=http://repository.jetbrains.com/all \
  -DarchetypeArtifactId=teamcity-plugin \
  -DarchetypeGroupId=org.jetbrains.teamcity.archetypes \
- -DarchetypeVersion=LATEST
+ -DarchetypeVersion=RELEASE
 ```
 
  and enter your GroupId (will be used as package prefix), ArtifactId (will be used as plugin name), Version 
@@ -21,20 +21,7 @@ mvn archetype:generate \
       <teamcity-version>8.1.4</teamcity-version>
   </properties>
     ```
-
-    3.2. Add plugin repository
-    ```xml
-  <pluginRepositories>
-    <pluginRepository>
-        <id>JetBrains</id>
-        <url>http://repository.jetbrains.com/all</url>
-    </pluginRepository>
-  </pluginRepositories>
-    ```
-
-    3.3. Add the plugin itself
-
-    Path to TeamCity is optional. Plugin can download TeamCity for you, but it will take time.
+    3.3. Check (and update if required) TeamCity directory. Plugin can download TeamCity for you, but it will take time.
     ```xml
  <build>
       <plugins>
