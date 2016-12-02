@@ -11,17 +11,17 @@ mvn archetype:generate \
  -DarchetypeVersion=RELEASE
 ```
 
- and enter your GroupId (will be used as package prefix), ArtifactId (will be used as plugin name), Version 
+ and enter your GroupId (will be used as package prefix), ArtifactId (will be used as the plugin name), Version 
 
-3. In root pom.xml
+3. In the root pom.xml
 
-    3.1. Check (and update if required) TeamCity version
+    3.1. Check (and update if required) the TeamCity version
     ```xml
   <properties>
       <teamcity-version>8.1.4</teamcity-version>
   </properties>
     ```
-    3.3. Check (and update if required) TeamCity directory. Plugin can download TeamCity for you, but it will take time.
+    3.3. Check (and update if required) the TeamCity directory. Plugin can download TeamCity for you, but it will take time.
     ```xml
  <build>
       <plugins>
@@ -40,11 +40,11 @@ mvn archetype:generate \
 
 4. Run
 ``` mvn package tc-sdk:start ```
-5. Now you have TeamCity server and agent with your plugin running.
+5. Now you have the TeamCity server and agent with your plugin running.
 
-   Open browser and go to [http://localhost:8111](http://localhost:8111)
+   Open the browser and go to [http://localhost:8111](http://localhost:8111)
 
    Debug ports: **10111** for server and **10112** for agent
 
 **P.S.**
-Run ```mvn tc-sdk:stop``` to shut down server and agent.
+Run ```mvn tc-sdk:stop``` to shut down the server and agent.
