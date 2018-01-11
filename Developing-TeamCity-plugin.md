@@ -4,11 +4,11 @@
 
 2. Execute 
 ```
-mvn archetype:generate \
- -DarchetypeRepository=http://repository.jetbrains.com/all \
- -DarchetypeArtifactId=teamcity-plugin \
- -DarchetypeGroupId=org.jetbrains.teamcity.archetypes \
- -DarchetypeVersion=10.0
+mvn org.apache.maven.plugins:maven-archetype-plugin:2.4:generate \
+  -DarchetypeRepository=http://download.jetbrains.com/teamcity-repository \
+  -DarchetypeArtifactId=teamcity-server-plugin \
+  -DarchetypeGroupId=org.jetbrains.teamcity.archetypes \
+  -DarchetypeVersion=RELEASE -DteamcityVersion=10.0 \
 ```
 
  and enter your GroupId (will be used as package prefix), ArtifactId (will be used as the plugin name), Version 
